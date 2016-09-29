@@ -1,4 +1,4 @@
-Welcome to the yargs wiki!
+Welcome to the yargs wiki (and cheat-sheet)!
 
 for `var y = require("yargs")`:
 
