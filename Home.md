@@ -45,6 +45,9 @@ for `var y = require("yargs")`:
 `y.config(object)`  
 * specify configuration by an object or a file
 
+`y.conflicts(x, y)`  
+* defines that `x` and `y` are mutually exclusive
+
 `y.count("b")`  
 * implicitly declare booleans: `app.js -b -b` -> .argv = {b:2}
 
